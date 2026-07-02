@@ -1,25 +1,37 @@
 # Pet Care Data Tracker
 
-## What Problem Does This Solve?
-Routine personal data can be analyzed with the same care as business data.
+> A small personal-analytics dashboard built with synthetic routine and expense data.
 
-## Why It Matters For Business
-This optional project adds a human storytelling angle while still showing EDA and dashboard skills.
+![Demo](assets/demo.svg)
+
+## Recruiter Snapshot
+
+| 30-second question | Answer |
+| --- | --- |
+| Problem | Routine tracking uses the same building blocks as business analytics: clean records, categories, completion rates, and trends. |
+| My role | I created synthetic routine records, built the Streamlit dashboard, and framed it as an optional storytelling project. |
+| Result | The demo summarizes 150 synthetic records across 75 tracked days with 72.7% completion and $933.54 in sample expenses. |
+| Portfolio signal | Adds a human, memorable project while still demonstrating EDA, dashboarding, and privacy-safe data storytelling. |
+| Data policy | All records are synthetic and safe for a public portfolio. |
 
 ## What I Built
-A Streamlit tracker for synthetic routines, expenses, completion rate, and preventive care notes.
 
-## Tools Used
-EDA, dashboarding, storytelling, routine tracking
+- KPI cards for completion rate, expenses, and tracked days.
+- Activity-mix bar chart and expense trend.
+- Sortable tracker table for all synthetic records.
 
-## Key Skills Demonstrated
-- Business problem framing.
-- Synthetic-data design for public portfolio use.
-- Reproducible Python workflow.
-- Clear documentation for recruiters and technical reviewers.
-- Privacy-safe storytelling: no employer, client, student, credential, medical, family, email, or real job-search data.
+## Evidence In This Repo
 
-## How To Run
+- `src/app.py` contains the Streamlit tracker.
+- `data/sample_synthetic_data.csv` contains synthetic records only.
+- `assets/demo.svg` provides a quick GitHub preview.
+
+## Tools And Concepts
+
+`Python`, `pandas`, `Streamlit`, `EDA`, `dashboarding`, `data storytelling`
+
+## Run Locally
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
@@ -27,15 +39,16 @@ python -m pip install -r requirements.txt
 streamlit run src/app.py
 ```
 
-## Screenshots Placeholder
-Add one screenshot here before publishing:
-- Suggested capture: Activity mix and expenses chart.
+## Limitations
 
-## What A Recruiter Should Notice
-Optional synthetic personal analytics dashboard for pet-care routines, expenses, reminders, and storytelling.
+This is not real pet, health, family, location, or payment data. It is a synthetic dashboard exercise.
 
-## What I Learned
-This project helped me practice turning an operations or AI-evaluation idea into a small, executable artifact with clean documentation, measurable output, and safe synthetic data.
+## Next Iteration
+
+- Add category filters and monthly summaries.
+- Add lightweight anomaly flags for missed routines.
+- Add a more polished mobile layout.
 
 ## Data Privacy
-All sample data is synthetic. This repository must not include private data from Teleperformance, Foundever, UAO, clients, professors, classmates, emails, credentials, IDs, health records, family records, or real job-search records.
+
+Every record, identifier, organization, person, scenario, and result in this project is synthetic unless explicitly marked otherwise. No employer, client, university, colleague, customer, credential, private path, or sensitive personal record is used.
